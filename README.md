@@ -100,11 +100,6 @@ This \(a\) is for **950nm wavelength**.
 <img width="652" height="327" alt="image" src="https://github.com/user-attachments/assets/1e939c0d-1928-4c6d-88a9-119590cd38ba" />
 
 
-## GRAPH
-<img width="917" height="467" alt="image" src="https://github.com/user-attachments/assets/85c88e8d-8f05-45fe-b6cf-4a46d1db7a92" />
-<img width="911" height="476" alt="image" src="https://github.com/user-attachments/assets/cd4570dc-1fca-4056-8ac1-d67ca894a4ed" />
-
-
 ## RESULT
 - Propagation loss and bending losses for **660nm** and **950nm** wavelengths were measured.  
 - Attenuation values compared and bending loss characteristics plotted.  
